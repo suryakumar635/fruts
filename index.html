@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Essentials Shop - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Fresh Daily <span class="logo-inr">🌿</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="cart.html" id="cart-nav-link">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </a>
+        </nav>
+    </header>
+
+    <section class="banner-slider">
+        <div class="slides-container">
+            <div class="slide" style="background-image: url('https://cdn.vectorstock.com/i/preview-1x/92/63/quality-guaranteed-certified-fresh-organic-badge-vector-46749263.jpg')">
+                <h2>Freshness Guaranteed</h2>
+            </div>
+            <div class="slide" style="background-image: url('https://i.pinimg.com/736x/a0/c5/3e/a0c53e6f7a91b635c73721c1a707211e.jpg')">
+                <h2>Mega Deals on Vegetables!</h2>
+            </div>
+            <div class="slide" style="background-image: url('https://www.shutterstock.com/image-vector/fast-delivery-service-concept-courier-260nw-2529822853.jpg')">
+                <h2>Fast Delivery Across India</h2>
+            </div>
+        </div>
+        <button class="prev-slide">❮</button>
+        <button class="next-slide">❯</button>
+        <div class="slide-dots"></div>
+    </section>
+
+    <main class="container">
+        <h2>Our Daily Essentials (Swipe to view more)</h2>
+        <section id="products-grid" class="product-horizontal-list">
+            
+            <div class="product-card" data-id="101" data-name="Milk (1L)" data-price="65">
+                <img src="https://nutritionsource.hsph.harvard.edu/wp-content/uploads/2024/11/AdobeStock_354060824-1024x683.jpeg" alt="Milk">
+                <h3>Fresh Milk (1L)</h3>
+                <p class="price-inr">₹65.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+            
+            <div class="product-card" data-id="102" data-name="Aashirvaad Atta" data-price="290">
+                <img src="https://m.media-amazon.com/images/I/71r-t5i3T8L._AC_UF1000,1000_QL80_.jpg" alt="Atta">
+                <h3>Aashirvaad Atta (5kg)</h3>
+                <p class="price-inr">₹290.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-id="201" data-name="Fresh Apples" data-price="180">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Red_Apple.jpg/1200px-Red_Apple.jpg" alt="Apples">
+                <h3>Fresh Apples (1kg)</h3>
+                <p class="price-inr">₹180.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+            
+            <div class="product-card" data-id="202" data-name="Bananas" data-price="50">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Bananas.jpg/1200px-Bananas.jpg" alt="Bananas">
+                <h3>Bananas (1 Dozen)</h3>
+                <p class="price-inr">₹50.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+             <div class="product-card" data-id="203" data-name="Sweet Grapes" data-price="120">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Table_grapes_on_white.jpg" alt="Grapes">
+                <h3>Sweet Grapes (500g)</h3>
+                <p class="price-inr">₹120.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-id="204" data-name="Mangoes (Alphonso)" data-price="350">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Mangoes_Hapus.jpg/1200px-Mangoes_Hapus.jpg" alt="Mangoes">
+                <h3>Alphonso Mangoes (1kg)</h3>
+                <p class="price-inr">₹350.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+            
+            <div class="product-card" data-id="301" data-name="Potatoes" data-price="40">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Patates.jpg/1200px-Patates.jpg" alt="Potatoes">
+                <h3>Potatoes (1kg)</h3>
+                <p class="price-inr">₹40.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-id="302" data-name="Onions" data-price="55">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Onion_Red_01.JPG/1200px-Onion_Red_01.JPG" alt="Onions">
+                <h3>Onions (1kg)</h3>
+                <p class="price-inr">₹55.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-id="303" data-name="Tomatoes (Hybrid)" data-price="60">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tomato_je.jpg/1200px-Tomato_je.jpg" alt="Tomatoes">
+                <h3>Tomatoes (1kg)</h3>
+                <p class="price-inr">₹60.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-id="304" data-name="Cabbage" data-price="35">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Cabbage_-_head.jpg/1200px-Cabbage_-_head.jpg" alt="Cabbage">
+                <h3>Cabbage (1pc)</h3>
+                <p class="price-inr">₹35.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-id="305" data-name="Carrots (Fresh)" data-price="70">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Carrots_in_a_basket.jpg/1200px-Carrots_in_a_basket.jpg" alt="Carrots">
+                <h3>Carrots (500g)</h3>
+                <p class="price-inr">₹70.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="cart.html">View Cart</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-section">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/instagram/" target="_blank" aria-label="Instagram">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="social-icon">
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/1200px-2021_Facebook_icon.svg.png" alt="Facebook" class="social-icon">
+                    </a>
+                    <a href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1200px-WhatsApp.svg.png" alt="WhatsApp" class="social-icon">
+                    </a>
+                </div>
+                <p class="contact-info">Email: support@freshdaily.in</p>
+                <p class="contact-info">Phone: +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Fresh Daily Essentials. All rights reserved. Prices in Indian Rupees (₹).</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

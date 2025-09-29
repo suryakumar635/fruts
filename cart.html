@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Shopping Cart <span class="logo-inr">₹</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cart.html" id="cart-nav-link">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </a>
+        </nav>
+    </header>
+
+    <main class="container cart-page">
+        <h2>Your Shopping Bag</h2>
+        
+        <section id="cart-items-container" class="cart-items-container">
+            <p id="empty-cart-message">Your cart is empty. Start shopping!</p>
+        </section>
+
+        <div class="cart-summary">
+            <h3>Cart Summary</h3>
+            <p>Subtotal: <span class="price-inr">₹<span id="cart-total-display">0.00</span></span></p>
+            <button id="checkout-btn" class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
